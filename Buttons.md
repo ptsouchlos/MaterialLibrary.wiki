@@ -1,6 +1,6 @@
 This library offers two main types of buttons so far. 
 * **[MaterialFloatingActionButton](#materialfloatingactionbutton)** - This provides the floating action button pattern seen in many apps today. It automatically takes the theming from the app and defaults to the accent color of the current style. 
-* **MaterialFlatButton** - This provides a flat button that reacts nicely to user input by slightly raising and with a visible ripple. 
+* **[MaterialFlatButton](#materialflatbutton)** - This provides a flat button that reacts nicely to user input by slightly raising and with a visible ripple. 
 
 ## MaterialFloatingActionButton
 
