@@ -74,3 +74,7 @@ This library offers two main types of Material Design inspired Menus (so far.)
 ````
 
 * Please note that you can **ONLY** use the `MaterialFABMenuItem` as a child of the `MaterialFloatingActionButtonMenu`, if you try to use some other class you'll get an error. 
+
+####XML Attributes
+* `mat_fab_menu_color` : use this to set the color of the menu.
+* `mat_fab_menu_showChildrenAlways` : use this to force all children to always be shown when the menu is inflated.
